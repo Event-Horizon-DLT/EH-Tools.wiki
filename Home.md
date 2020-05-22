@@ -14,3 +14,6 @@ There's an option for the output to be text or a random name. You can also list 
 You can also read the content without decrypting the file if it's text (-M -m options). -M matches the file name against the one inside the file (regardless of what the actual name is) e.g. warp -M eric.txt will list the content (-m=more) even if the file is called abc.bin
 -s is subdirectory recursive search so you can do
 warp -L eric.* -s -Z    which will look for files called eric.* hidden inside any file in the sub directory tree with password (prompted after -Z) -z to add pwd to command line.
+
+### future evolutions
+warp currently use  a propriatory 96 bits encryption algorithm. First improvement is to use instead AES and SHA-3 for encryption. (to be completed)
