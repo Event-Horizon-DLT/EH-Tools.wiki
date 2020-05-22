@@ -10,10 +10,12 @@ create a working dir and a random file (of copy any file in binary or text (crea
 warp <filename> 
 The above is the simplest it will encrypt with a default password (not much use). Default out is .war extension added
 There's an option for the output to be text or a random name. You can also list files encrypted with a given password. You can encrypt different files with different passwords and list only ones with a given password
--X prompts you for the password (encryption key) -z <pwd> allows it on the command line.
-You can also read the content without decrypting the file if it's text (-M -m options). -M matches the file name against the one inside the file (regardless of what the actual name is) e.g. warp -M eric.txt will list the content (-m=more) even if the file is called abc.bin
--s is subdirectory recursive search so you can do
-warp -L eric.* -s -Z    which will look for files called eric.* hidden inside any file in the sub directory tree with password (prompted after -Z) -z to add pwd to command line.
+* -X prompts you for the password (encryption key) 
+* -z <pwd> allows it on the command line.
+You can also read the content without decrypting the file if it's text (-M -m options). 
+* -M matches the file name against the one inside the file (regardless of what the actual name is) e.g. warp -M eric.txt
+* -m will list the content (-m=more) even if the file is called abc.bin
+* -s is subdirectory recursive search so you can do warp -L eric.* -s -Z which will look for files called eric.* hidden inside any file in the sub directory tree with password (prompted after -Z) -z to add pwd to command line.
 
 ### future evolutions
 warp currently use  a propriatory 96 bits encryption algorithm. First improvement is to use instead AES and SHA-3 for encryption. (to be completed)
