@@ -1,7 +1,7 @@
 # instructions
 ## WARP (developed by Nick Dunstone)
-Warp is a binary executable that uses simple cypher functions to encrypt and reformat any file, folders or folder tree in a matter of seconds: warp your source code into an encrypted txt file, keep it safe and untraceable! Warp runs on command line, in Linux and Windows OS. As an illustration of our development philosophy it only uses low level C++ functions.  
-It is therefore extremely robust, dense, simple to deploy and backward compatible all the way down to Windows XP (we successfully run tests on a 2005 Windows XP laptop). Initial version was coded over 20 years ago, and though a few new features were added, WARP never needed any update to run on the more recent Windows or Linux versions. 
+Warp is a binary executable that uses cypher functions to encrypt and reformat any file, folders or folder tree in a matter of seconds: warp your sensitive data into an encrypted txt file, keep it safe and untraceable! Warp runs on command line, in Linux and Windows OS. As an illustration of our development philosophy it only uses low level C++ functions.  
+It is therefore extremely robust, dense, simple to deploy and backward compatible all the way down to Windows XP (we successfully run tests on a 2005 Windows XP laptop). 
 
 ### Deployment
 Deployment is extremely simple: Create a bin directory and set the windows path to point to it. You'll need this for all binaries in the EH suite in due course!
