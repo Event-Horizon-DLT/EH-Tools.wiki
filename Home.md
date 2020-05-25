@@ -8,8 +8,8 @@ Deployment is extremely simple: Create a bin directory and set the windows path 
 create a working dir and you are ready to go.
 
 ### Commands
-warp <filename> 
-The above is the simplest it will encrypt with a default password (not much use). Default out is .war extension added
+`warp <filename> `
+This is the simplest command. It will encrypt with a default password. Default output is .war extension added.
 There's an option for the output to be text or a random name. You can also list files encrypted with a given password. You can encrypt different files with different passwords and list only ones with a given password
 * -w (default)
 * -R
