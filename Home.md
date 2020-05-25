@@ -9,6 +9,8 @@ create a working dir and you are ready to go.
 
 ### Commands
 `warp <filename> `
+
+
 This is the simplest command. It will encrypt with a default password. Default output is .war extension added.
 There's an option for the output to be text or a random name. You can also list files encrypted with a given password. You can encrypt different files with different passwords and list only ones with a given password
 * -w (default)
