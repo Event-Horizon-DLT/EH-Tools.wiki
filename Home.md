@@ -5,7 +5,7 @@ It is therefore extremely robust, dense, simple to deploy and backward compatibl
 
 ### Deployment
 Deployment is extremely simple: Create a bin directory and set the windows path to point to it. You'll need this for all binaries in the EH suite in due course!
-create a working dir and a random file (of copy any file in binary or text (create text if need be)).
+create a working dir and you are ready to go.
 
 ### Commands
 warp <filename> 
