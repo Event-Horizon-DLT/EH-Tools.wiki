@@ -31,5 +31,5 @@ You can also read the content without decrypting the file if it's text (-M -m op
 
 
 ### Future evolutions
-warp currently use  a propriatory 96 bits encryption algorithm. First improvement is to use instead AES-128 and SHA-3 for encryption. On top of this improvement of the current encryption standard, we want to add an additional layer of proprietary permutation, thus reinforcing the safety of the encrypted data (to be completed).  
-Hash function: creates a hash of the file without decoding it, allowing builting it zero knowledge proof functionality
+This first version uses  a proprietary 96 bits encryption algorithm. First improvement is to use instead AES-128 and SHA-3 for encryption. On top of this improvement of the current encryption standard, we want to add an additional layer of proprietary permutation, thus reinforcing the safety of the encrypted data (to be completed).  
+Hash function: creates a hash of the file without decoding it, allowing building it zero knowledge proof functionality
