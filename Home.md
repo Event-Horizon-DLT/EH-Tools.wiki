@@ -23,7 +23,7 @@ This is the simplest command. It will encrypt with a default password. Default o
 There's an option for the output to be text or a random name. You can also list files encrypted with a given password. You can encrypt different files with different passwords and list only ones with a given password
 * -w (default)
 
-`warp  -w testfile.pdf ` will encrypt the testfile.pdf file and create testfile_pdf.war encrypted file 
+`warp  -w testmsg.xml ` will encrypt the testmsg.xml file and create testmsg_xml.war encrypted file 
 * -r -R
  
 `warp  -r <filename> ` will allow you to decrypt a warped file using the **warped** file name (e.g. testmsg_xml.war)
