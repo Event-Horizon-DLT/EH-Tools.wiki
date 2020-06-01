@@ -1,4 +1,4 @@
-# instructions for WARP (developed by Nick Dunstone)
+# Instructions for WARP (developed by Nick Dunstone)
 
 Warp is a binary executable that uses cypher functions to encrypt and reformat any file, folders or folder tree in a matter of seconds: warp your sensitive data into an encrypted txt file, keep it safe and untraceable! Warp can be called programatically and runs on command line, in Linux and Windows OS. As an illustration of our development philosophy it only uses low level C++ functions: It is therefore extremely robust, dense, simple to deploy and backward compatible all the way down to Windows XP (we successfully run tests on a 2005 Windows XP laptop). 
 
