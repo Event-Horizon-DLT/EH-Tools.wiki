@@ -9,11 +9,11 @@ create a working dir and you are ready to go.
 
 ## Commands
 
-The default warped output filename is the input file with the last dot changed to an underscore and the .war file extension appended. If no file name is supplied for a recovery / decyphering operation, the name of the original file is used. 
+The default _warped_ output filename is the input file with the last dot changed to an underscore and the .war file extension appended. If no file name is supplied for a recovery / decyphering operation, the name of the original file is used. 
 
 By default input files are deleted if the operation was successful. 
 
-files warped with a given cypher key will only be recognised by the utility if the same key is supplied for decryption/listing. The order and position of switches with regard to other arguments is not relevant. 
+Files _warped_ with a given cypher key will only be recognised by the utility if the same key is supplied for decryption/listing. The order and position of switches with regard to other arguments is not relevant. 
 
 
 `warp <filename> `
