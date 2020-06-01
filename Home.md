@@ -22,9 +22,13 @@ files warped with a given cypher key will only be recognised by the utility if t
 This is the simplest command. It will encrypt with a default password. Default output is .war extension added.
 There's an option for the output to be text or a random name. You can also list files encrypted with a given password. You can encrypt different files with different passwords and list only ones with a given password
 * -w (default)
+
 `warp  -w testfile.pdf ` will encrypt the testfile.pdf file and create testfile_pdf.war encrypted file 
 * -r -R
- `warp  -r <filename> ` will allow you to decrypt a warped file using the **warped** file name (e.g. testmsg_xml.war)
+ 
+`warp  -r <filename> ` will allow you to decrypt a warped file using the **warped** file name (e.g. testmsg_xml.war)
+
+
 `warp -R <filename> ` will allow you to decrypt a warped file using the **original** file name (e.g. testmsg.xml)
 * -Z prompts you for the password (encryption key) 
 * -z <pwd> allows it on the command line.
